@@ -32,7 +32,7 @@
 
 ###
 
-<p align="left">Yo soy un Front-end y Back-end Junior, de CABA, Argentina<br>- 🔭 Actualmente trabajo en una pasantia en Maitén Cooperativa.<br>- 📚 Actualmente estoy terminando el 6° año de secundaria, y el año que viene tengo pensado entrar a la UTN a estudiar Ing. en Sistemas.<br>- ⚡ En mi tiempo libre me gusta hacer pequeños proyectos en la computadora.</p>
+<p align="left">Yo soy un Front-end y Back-end Junior, de CABA, Argentina.<br>- 📚 Recientemente termine la secundaria tecnica en computación.<br>- 🔭Este verano termino el curso de ingreso a la UTN para estudiar Ing. en Sistemas.<br>- ⚡ En mi tiempo libre me gusta hacer pequeños proyectos en la computadora.</p>
 
 ###
 
