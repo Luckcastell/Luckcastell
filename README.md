@@ -32,7 +32,7 @@
 
 ###
 
-<p align="left">Yo soy un Front-end y Back-end Junior, de CABA, Argentina.<br>- 📚 Recientemente termine la secundaria tecnica en computación.<br>- 🔭Este verano termino el curso de ingreso a la UTN para estudiar Ing. en Sistemas.<br>- ⚡ En mi tiempo libre me gusta hacer pequeños proyectos en la computadora.</p>
+<p align="left">Yo soy un Front-end y Back-end Junior, de CABA, Argentina.<br>- 📚 Soy tecnico en computación.<br>- 🔭 También soy estudiante de la UTN y curso la carrera de Ing. en Sistemas.<br>- ⚡ En mi tiempo libre me gusta hacer pequeños proyectos en la computadora.</p>
 
 ###
 
