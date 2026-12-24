@@ -1,92 +1,64 @@
-<br clear="both">
 
-<img align="right" height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif"  />
+# Luca Castelli
 
-###
+**Desarrollador de Software Junior | Técnico en Computación**
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/luca-castelli-55556b348/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn.com&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  </a>
-  <a href="https://www.instagram.com/luck_castell/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="instagram logo"  />
-  </a>
-  <a href="https://x.com/LucaCas97689952" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=X.com&logo=twitter&label=&color=000&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="twitter logo"  />
-  </a>
-</div>
+Buenos Aires, Argentina
 
-###
+[LinkedIn](https://www.linkedin.com/in/luca-castelli-55556b348/) · [Sitio web](https://lcastelli.com.ar)
 
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=Luckcastell.Luckcastell&"  />
-</div>
+## Sobre mí
 
-###
+Soy técnico en computación y desarrollador de software junior con experiencia práctica en desarrollo web, comercio electrónico, integración de APIs y creación de aplicaciones de escritorio y Android.
 
-<h2 align="center">Hola👋 me llamo Luca Castelli</h2>
+Desde 2024 realizo trabajos independientes para negocios y emprendimientos. También cuento con experiencia profesional en el desarrollo de nuevas funcionalidades para sistemas de gestión y en proyectos personales de inteligencia artificial.
 
-###
+Actualmente busco oportunidades laborales relacionadas con el desarrollo de software en Argentina.
 
-<h3 align="left">👩‍💻  Acerca de mi:</h3>
+## Experiencia profesional
 
-###
+- **Mylos App:** desarrollo de funcionalidades para un sistema de gestión omnicanal e integración de APIs de Mercado Libre y Mercado Pago.
+- **Desarrollo independiente:** creación de sitios web, comercio electrónico, soporte técnico y mantenimiento.
+- **Maitén Cooperativa de Crédito:** pasantía en desarrollo web, trabajando en propuestas para la renovación de su sitio institucional.
 
-<p align="left">Yo soy un Front-end y Back-end Junior, de CABA, Argentina.<br>- 📚 Soy tecnico en computación.<br>- 🔭 También soy estudiante de la UTN y curso la carrera de Ing. en Sistemas.<br>- ⚡ En mi tiempo libre me gusta hacer pequeños proyectos en la computadora.</p>
+## Tecnologías y herramientas
 
-###
+| Área | Tecnologías |
+| --- | --- |
+| Lenguajes y tecnologías web | Python, TypeScript, JavaScript, Kotlin, C#, Java, PHP, HTML y CSS |
+| Frameworks y bibliotecas | FastAPI, Bootstrap, Windows Forms, GTK y LangChain |
+| Bases de datos | MySQL y ChromaDB |
+| Inteligencia artificial | Groq, Ollama, Claude, modelos locales, TTS y STT |
+| Herramientas y entornos | Git, GitHub, Linux y Windows |
+| Desarrollo asistido por IA | Claude Code y Google Antigravity |
 
-<h3 align="left">🛠 Lenguajes y herramientas:</h3>
+## Proyectos destacados
 
-###
+| Proyecto | Descripción | Tecnologías |
+| --- | --- | --- |
+| [CeCe](https://github.com/Luckcastell/CeCe) | Asistente inteligente de escritorio para Linux, con modelos de IA, interacción por voz y herramientas del sistema. | Python, GTK, Ollama, Claude Code |
+| [Suriel 2.1](https://github.com/Luckcastell/Asistente-Personal-Inteligente.2.1) | Asistente de IA con base de conocimiento privada y recuperación de información desde documentos PDF. | Python, FastAPI, LangChain, ChromaDB |
+| [Suriel 3.1.1](https://github.com/Luckcastell/Asistente-Personal-Inteligente.3.1.1) | Evolución de Suriel orientada al desarrollo de una aplicación de escritorio nativa para Windows. | C#, .NET 8, Windows Forms |
+| [Pasantía Maitén](https://github.com/Luckcastell/Pasantia_Maiten-Coop) | Propuestas y prototipos de desarrollo web realizados durante una pasantía profesional. | HTML, CSS, JavaScript, PHP, Bootstrap, MySQL |
+| [LCastelliDev](https://github.com/Luckcastell/LCastelliDev) | Sitio web personal y profesional con diseño adaptable y calculadora de presupuestos. | HTML, CSS, JavaScript |
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="php logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" height="40" alt="arduino logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unity/unity-original.svg" height="40" alt="unity logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/blender/blender-original.svg" height="40" alt="blender logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" height="40" alt="visualstudio logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=github" height="40" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/trello/trello-plain.svg" height="40" alt="trello logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg" height="40" alt="photoshop logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" height="40" alt="canva logo"  />
-</div>
+## Metodología de trabajo
 
-###
+Utilizo herramientas de inteligencia artificial como parte de mi flujo de desarrollo para optimizar tareas de implementación, supervisar modificaciones, validar resultados y realizar mejoras iterativas.
 
-<h3 align="left">🔥   Mis Stats :</h3>
+## Formación
 
-###
+- Técnico en Computación — Hogar Naval Stella Maris E.T. N.º 37 D.E. 11.
+- Ingeniería en Sistemas de Información — Universidad Tecnológica Nacional (estudios pausados temporalmente).
+- Formación continua en desarrollo Full Stack mediante freeCodeCamp.
 
-<br clear="both">
+## Actualmente
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Luckcastell&hide_title=true&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=es&hide_border=false&order=1" height="250" alt="stats graph" /> <br>
-  <img src="https://streak-stats.demolab.com?user=Luckcastell&locale=es&mode=weekly&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
-</div>
+- Desarrollando una aplicación Android de organización personal en Kotlin, en etapa de pruebas y mejora iterativa.
+- Ampliando mis conocimientos de desarrollo Full Stack.
+- Buscando nuevas oportunidades profesionales.
 
-###
+## Contacto
+
+- [LinkedIn](https://www.linkedin.com/in/luca-castelli-55556b348/)
+- [Sitio web profesional](https://lcastelli.com.ar)
